@@ -1,0 +1,6 @@
+{
+  "required": false,
+  "package": "dev.meowser.diegeticvitals.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": []
+}

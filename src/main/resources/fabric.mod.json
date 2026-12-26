@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "diegetic_vitals",
+  "version": "${version}",
+  "name": "Diegetic Vitals",
+  "description": "Subtle client-side screen-edge feedback for health, cold, fire, and hunger.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.meowser.diegeticvitals.client.DiegeticVitalsClient"
+    ]
+  },
+  "mixins": [
+    "diegetic-vitals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.3 <26.4",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
